@@ -1,0 +1,116 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Where uploaded photos/videos go by default (can be overridden per field below)
+media_folder: "images"
+public_folder: "/images"
+
+# Shows a "Publish" flow with drafts you can review before they go live.
+# Set to false if you'd rather changes go live the instant you hit Save.
+publish_mode: simple
+
+collections:
+  - name: "settings"
+    label: "Website Content"
+    files:
+      - file: "content/site.json"
+        label: "Edit Website"
+        name: "site"
+        fields:
+          - label: "Contact Details"
+            name: "contact"
+            widget: "object"
+            fields:
+              - {label: "WhatsApp Number (no + or spaces, e.g. 971586591509)", name: "whatsappNumber", widget: "string"}
+              - {label: "Pre-filled WhatsApp Message", name: "whatsappMessage", widget: "string"}
+              - {label: "Instagram Handle (no @)", name: "instagramHandle", widget: "string"}
+
+          - label: "Hero (Top of Page)"
+            name: "hero"
+            widget: "object"
+            fields:
+              - {label: "Small Label Above Title", name: "eyebrow", widget: "string"}
+              - {label: "Title Line 1", name: "line1", widget: "string"}
+              - {label: "Title Line 2 (shown in red)", name: "line2", widget: "string"}
+              - {label: "Title Line 3", name: "line3", widget: "string"}
+              - {label: "Subheadline", name: "subline", widget: "text"}
+              - {label: "Button Text", name: "buttonText", widget: "string"}
+              - {label: "Hero Photo", name: "image", widget: "image"}
+
+          - label: "About Me"
+            name: "about"
+            widget: "object"
+            fields:
+              - {label: "Small Label", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Title Accent (shown in red script)", name: "titleAccent", widget: "string"}
+              - label: "Paragraphs"
+                name: "paragraphs"
+                widget: "list"
+                field: {label: "Paragraph", name: "paragraph", widget: "text"}
+              - label: "Checklist Points"
+                name: "checklist"
+                widget: "list"
+                field: {label: "Point", name: "point", widget: "string"}
+              - {label: "About Photo", name: "image", widget: "image"}
+
+          - {label: "Services Section Title", name: "servicesTitle", widget: "string"}
+          - {label: "Services Section Title Accent (red script)", name: "servicesTitleAccent", widget: "string"}
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - {label: "Service Name", name: "name", widget: "string"}
+              - {label: "Tag", name: "tag", widget: "string", hint: "e.g. 'In-person · UAE', 'Online · Anywhere', or 'Coming Soon'"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Coming Soon?", name: "comingSoon", widget: "boolean", default: false}
+          - {label: "Note Under Services", name: "servicesNote", widget: "string"}
+
+          - {label: "Gallery Section Title", name: "galleryTitle", widget: "string"}
+          - {label: "Gallery Section Title Accent (red script)", name: "galleryTitleAccent", widget: "string"}
+          - label: "Gallery Photos"
+            name: "gallery"
+            widget: "list"
+            field: {label: "Photo", name: "photo", widget: "image"}
+
+          - {label: "Videos Section Title", name: "videosTitle", widget: "string"}
+          - {label: "Videos Section Title Accent (red script)", name: "videosTitleAccent", widget: "string"}
+          - label: "Videos"
+            name: "videos"
+            widget: "list"
+            field:
+              label: "Video File (.mp4)"
+              name: "clip"
+              widget: "file"
+              media_folder: "/videos"
+              public_folder: "/videos"
+
+          - {label: "Testimonials Section Title", name: "testimonialsTitle", widget: "string"}
+          - {label: "Testimonials Section Title Accent (red script)", name: "testimonialsTitleAccent", widget: "string"}
+          - label: "Testimonials"
+            name: "testimonials"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.stars}}★"
+            fields:
+              - {label: "Quote", name: "quote", widget: "text"}
+              - {label: "Client Name", name: "name", widget: "string"}
+              - {label: "Detail (service + city)", name: "detail", widget: "string"}
+              - {label: "Star Rating", name: "stars", widget: "number", default: 5, value_type: "int", min: 1, max: 5}
+
+          - label: "Booking Call-To-Action (bottom section)"
+            name: "cta"
+            widget: "object"
+            fields:
+              - {label: "Small Label", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Title Accent (red script)", name: "titleAccent", widget: "string"}
+              - {label: "Text", name: "text", widget: "text"}
+              - {label: "Button Text", name: "buttonText", widget: "string"}
+
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - {label: "Footer Line", name: "line", widget: "string"}
