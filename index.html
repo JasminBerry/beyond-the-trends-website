@@ -12,6 +12,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Archivo+Black&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Handles invite/password-reset links from the admin dashboard login system.
+       Must be on every page (not just /admin) because those email links point here. -->
+  <script defer src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
 <body>
 
@@ -140,5 +144,14 @@
   </a>
 
   <script src="js/main.js"></script>
+  <script>
+    // Sends you to the admin dashboard right after you accept an invite,
+    // confirm your account, or reset your password via an emailed link.
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("login", () => {
+        document.location.href = "/admin/";
+      });
+    }
+  </script>
 </body>
 </html>
