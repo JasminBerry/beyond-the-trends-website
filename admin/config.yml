@@ -6,6 +6,14 @@ backend:
 media_folder: "images"
 public_folder: "/images"
 
+# Photos upload to Cloudinary instead of GitHub — no file-size limit,
+# and Cloudinary auto-optimizes images for faster page loads.
+media_library:
+  name: cloudinary
+  config:
+    cloud_name: "j730iz9p"
+    api_key: "338333592156736"
+
 # Shows a "Publish" flow with drafts you can review before they go live.
 # Set to false if you'd rather changes go live the instant you hit Save.
 publish_mode: simple
