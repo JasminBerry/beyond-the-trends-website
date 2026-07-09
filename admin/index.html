@@ -9,7 +9,9 @@
 </head>
 <body>
   <!-- Loads the visual editor (Decap CMS) using admin/config.yml -->
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <!-- Pinned to a specific version (not a floating range) so the dashboard
+       never silently changes behavior underneath you. -->
+  <script src="https://unpkg.com/decap-cms@3.14.1/dist/decap-cms.js"></script>
   <script>
     if (window.netlifyIdentity) {
       window.netlifyIdentity.on("init", (user) => {

@@ -22,95 +22,106 @@ collections:
             name: "contact"
             widget: "object"
             fields:
-              - {label: "WhatsApp Number (no + or spaces, e.g. 971586591509)", name: "whatsappNumber", widget: "string"}
-              - {label: "Pre-filled WhatsApp Message", name: "whatsappMessage", widget: "string"}
-              - {label: "Instagram Handle (no @)", name: "instagramHandle", widget: "string"}
+              - {label: "WhatsApp Number (no + or spaces, e.g. 971586591509)", name: "whatsappNumber", widget: "string", required: false}
+              - {label: "Pre-filled WhatsApp Message", name: "whatsappMessage", widget: "string", required: false}
+              - {label: "Instagram Handle (no @)", name: "instagramHandle", widget: "string", required: false}
 
           - label: "Hero (Top of Page)"
             name: "hero"
             widget: "object"
             fields:
-              - {label: "Small Label Above Title", name: "eyebrow", widget: "string"}
-              - {label: "Title Line 1", name: "line1", widget: "string"}
-              - {label: "Title Line 2 (shown in red)", name: "line2", widget: "string"}
-              - {label: "Title Line 3", name: "line3", widget: "string"}
-              - {label: "Subheadline", name: "subline", widget: "text"}
-              - {label: "Button Text", name: "buttonText", widget: "string"}
-              - {label: "Hero Photo", name: "image", widget: "image"}
+              - {label: "Small Label Above Title", name: "eyebrow", widget: "string", required: false}
+              - {label: "Title Line 1", name: "line1", widget: "string", required: false}
+              - {label: "Title Line 2 (shown in red)", name: "line2", widget: "string", required: false}
+              - {label: "Title Line 3", name: "line3", widget: "string", required: false}
+              - {label: "Subheadline", name: "subline", widget: "text", required: false}
+              - {label: "Button Text", name: "buttonText", widget: "string", required: false}
+              - {label: "Hero Photo", name: "image", widget: "image", required: false}
 
           - label: "About Me"
             name: "about"
             widget: "object"
             fields:
-              - {label: "Small Label", name: "eyebrow", widget: "string"}
-              - {label: "Title", name: "title", widget: "string"}
-              - {label: "Title Accent (shown in red script)", name: "titleAccent", widget: "string"}
+              - {label: "Small Label", name: "eyebrow", widget: "string", required: false}
+              - {label: "Title", name: "title", widget: "string", required: false}
+              - {label: "Title Accent (shown in red script)", name: "titleAccent", widget: "string", required: false}
               - label: "Paragraphs"
                 name: "paragraphs"
                 widget: "list"
-                field: {label: "Paragraph", name: "paragraph", widget: "text"}
+                required: false
+                field: {label: "Paragraph", name: "paragraph", widget: "text", required: false}
               - label: "Checklist Points"
                 name: "checklist"
                 widget: "list"
-                field: {label: "Point", name: "point", widget: "string"}
-              - {label: "About Photo", name: "image", widget: "image"}
+                required: false
+                field: {label: "Point", name: "point", widget: "string", required: false}
+              - {label: "About Photo", name: "image", widget: "image", required: false}
 
-          - {label: "Services Section Title", name: "servicesTitle", widget: "string"}
-          - {label: "Services Section Title Accent (red script)", name: "servicesTitleAccent", widget: "string"}
+          - {label: "Services Section Title", name: "servicesTitle", widget: "string", required: false}
+          - {label: "Services Section Title Accent (red script)", name: "servicesTitleAccent", widget: "string", required: false}
           - label: "Services"
             name: "services"
             widget: "list"
+            required: false
             summary: "{{fields.name}}"
             fields:
-              - {label: "Service Name", name: "name", widget: "string"}
-              - {label: "Tag", name: "tag", widget: "string", hint: "e.g. 'In-person · UAE', 'Online · Anywhere', or 'Coming Soon'"}
-              - {label: "Description", name: "description", widget: "text"}
-              - {label: "Coming Soon?", name: "comingSoon", widget: "boolean", default: false}
-          - {label: "Note Under Services", name: "servicesNote", widget: "string"}
+              - {label: "Service Name", name: "name", widget: "string", required: false}
+              - {label: "Tag", name: "tag", widget: "string", required: false, hint: "e.g. 'In-person · UAE', 'Online · Anywhere', or 'Coming Soon'"}
+              - {label: "Description", name: "description", widget: "text", required: false}
+              - {label: "Coming Soon?", name: "comingSoon", widget: "boolean", default: false, required: false}
+          - {label: "Note Under Services", name: "servicesNote", widget: "string", required: false}
 
-          - {label: "Gallery Section Title", name: "galleryTitle", widget: "string"}
-          - {label: "Gallery Section Title Accent (red script)", name: "galleryTitleAccent", widget: "string"}
+          - {label: "Show Gallery Section?", name: "showGallery", widget: "boolean", default: true, required: false, hint: "Turn off to hide the whole Gallery section from the site instead of deleting its title."}
+          - {label: "Gallery Section Title", name: "galleryTitle", widget: "string", required: false}
+          - {label: "Gallery Section Title Accent (red script)", name: "galleryTitleAccent", widget: "string", required: false}
           - label: "Gallery Photos"
             name: "gallery"
             widget: "list"
-            field: {label: "Photo", name: "photo", widget: "image"}
+            required: false
+            field: {label: "Photo", name: "photo", widget: "image", required: false}
 
-          - {label: "Videos Section Title", name: "videosTitle", widget: "string"}
-          - {label: "Videos Section Title Accent (red script)", name: "videosTitleAccent", widget: "string"}
+          - {label: "Show Videos Section?", name: "showVideos", widget: "boolean", default: true, required: false, hint: "Turn off to hide the whole Videos section from the site instead of deleting its title."}
+          - {label: "Videos Section Title", name: "videosTitle", widget: "string", required: false}
+          - {label: "Videos Section Title Accent (red script)", name: "videosTitleAccent", widget: "string", required: false}
           - label: "Videos"
             name: "videos"
             widget: "list"
+            required: false
             field:
               label: "Video File (.mp4)"
               name: "clip"
               widget: "file"
+              required: false
               media_folder: "/videos"
               public_folder: "/videos"
+              hint: "Keep video files under 8MB or they may fail to upload through this dashboard."
 
-          - {label: "Testimonials Section Title", name: "testimonialsTitle", widget: "string"}
-          - {label: "Testimonials Section Title Accent (red script)", name: "testimonialsTitleAccent", widget: "string"}
+          - {label: "Show Testimonials Section?", name: "showTestimonials", widget: "boolean", default: true, required: false, hint: "Turn off to hide the whole Testimonials section from the site instead of deleting its title."}
+          - {label: "Testimonials Section Title", name: "testimonialsTitle", widget: "string", required: false}
+          - {label: "Testimonials Section Title Accent (red script)", name: "testimonialsTitleAccent", widget: "string", required: false}
           - label: "Testimonials"
             name: "testimonials"
             widget: "list"
+            required: false
             summary: "{{fields.name}} — {{fields.stars}}★"
             fields:
-              - {label: "Quote", name: "quote", widget: "text"}
-              - {label: "Client Name", name: "name", widget: "string"}
-              - {label: "Detail (service + city)", name: "detail", widget: "string"}
-              - {label: "Star Rating", name: "stars", widget: "number", default: 5, value_type: "int", min: 1, max: 5}
+              - {label: "Quote", name: "quote", widget: "text", required: false}
+              - {label: "Client Name", name: "name", widget: "string", required: false}
+              - {label: "Detail (service + city)", name: "detail", widget: "string", required: false}
+              - {label: "Star Rating", name: "stars", widget: "number", default: 5, value_type: "int", min: 1, max: 5, required: false}
 
           - label: "Booking Call-To-Action (bottom section)"
             name: "cta"
             widget: "object"
             fields:
-              - {label: "Small Label", name: "eyebrow", widget: "string"}
-              - {label: "Title", name: "title", widget: "string"}
-              - {label: "Title Accent (red script)", name: "titleAccent", widget: "string"}
-              - {label: "Text", name: "text", widget: "text"}
-              - {label: "Button Text", name: "buttonText", widget: "string"}
+              - {label: "Small Label", name: "eyebrow", widget: "string", required: false}
+              - {label: "Title", name: "title", widget: "string", required: false}
+              - {label: "Title Accent (red script)", name: "titleAccent", widget: "string", required: false}
+              - {label: "Text", name: "text", widget: "text", required: false}
+              - {label: "Button Text", name: "buttonText", widget: "string", required: false}
 
           - label: "Footer"
             name: "footer"
             widget: "object"
             fields:
-              - {label: "Footer Line", name: "line", widget: "string"}
+              - {label: "Footer Line", name: "line", widget: "string", required: false}

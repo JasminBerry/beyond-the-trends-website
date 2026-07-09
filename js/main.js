@@ -13,6 +13,16 @@ fetch("content/site.json?_=" + Date.now())
 function renderSite(C) {
   const $ = (id) => document.getElementById(id);
 
+  // Hides a whole section (and its nav link) when its dashboard toggle is off.
+  function setSectionVisible(sectionId, navId, visible) {
+    const section = $(sectionId);
+    const nav = $(navId);
+    if (visible === false) {
+      if (section) section.style.display = "none";
+      if (nav) nav.style.display = "none";
+    }
+  }
+
   /* ---------- Contact links ---------- */
   const waUrl =
     "https://wa.me/" +
@@ -102,6 +112,7 @@ function renderSite(C) {
   );
 
   /* ---------- Gallery ---------- */
+  setSectionVisible("gallery", "nav-gallery", C.showGallery);
   $("gallery-title").textContent = C.galleryTitle;
   $("gallery-title-accent").textContent = C.galleryTitleAccent;
 
@@ -115,6 +126,7 @@ function renderSite(C) {
   });
 
   /* ---------- Videos ---------- */
+  setSectionVisible("videos", "nav-videos", C.showVideos);
   $("videos-title").textContent = C.videosTitle;
   $("videos-title-accent").textContent = C.videosTitleAccent;
 
@@ -129,6 +141,7 @@ function renderSite(C) {
   });
 
   /* ---------- Testimonials ---------- */
+  setSectionVisible("testimonials", "nav-testimonials", C.showTestimonials);
   $("testimonials-title").textContent = C.testimonialsTitle;
   $("testimonials-title-accent").textContent = C.testimonialsTitleAccent;
 

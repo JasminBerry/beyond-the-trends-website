@@ -4,7 +4,6 @@
     "whatsappMessage": "Hi! I'd love to book a styling session ✨",
     "instagramHandle": "Beyond.The.Trends"
   },
-
   "hero": {
     "eyebrow": "PERSONAL STYLIST — UAE & ONLINE",
     "line1": "STYLE THAT GOES",
@@ -14,7 +13,6 @@
     "buttonText": "Book Your Session Now",
     "image": "images/hero.png"
   },
-
   "about": {
     "eyebrow": "ABOUT ME",
     "title": "Hi, I'm your stylist.",
@@ -31,7 +29,6 @@
     ],
     "image": "images/brand.png"
   },
-
   "servicesTitle": "Discover my styling",
   "servicesTitleAccent": "services.",
   "services": [
@@ -73,7 +70,7 @@
     }
   ],
   "servicesNote": "In-person services are currently available in the UAE. Online services are available worldwide.",
-
+  "showGallery": true,
   "galleryTitle": "Styling",
   "galleryTitleAccent": "gallery.",
   "gallery": [
@@ -84,7 +81,7 @@
     "images/gallery-5.png",
     "images/gallery-6.png"
   ],
-
+  "showVideos": true,
   "videosTitle": "Watch me",
   "videosTitleAccent": "style.",
   "videos": [
@@ -92,7 +89,7 @@
     "videos/video-2.mp4",
     "videos/video-3.mp4"
   ],
-
+  "showTestimonials": true,
   "testimonialsTitle": "What my clients",
   "testimonialsTitleAccent": "say.",
   "testimonials": [
@@ -115,7 +112,6 @@
       "stars": 5
     }
   ],
-
   "cta": {
     "eyebrow": "READY WHEN YOU ARE",
     "title": "Book your session",
@@ -123,7 +119,6 @@
     "text": "Message me on WhatsApp and tell me a little about you and your closet. I'll get back to you with the perfect session for your needs.",
     "buttonText": "Book on WhatsApp"
   },
-
   "footer": {
     "line": "Beyond The Trends — Personal Stylist · UAE & Online"
   }
