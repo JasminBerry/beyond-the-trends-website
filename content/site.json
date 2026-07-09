@@ -4,17 +4,11 @@
     "whatsappMessage": "Hi! I'd love to book a styling session ✨",
     "instagramHandle": "Beyond.The.Trends"
   },
-
-  "hero": {
-    "eyebrow": "PERSONAL STYLIST — UAE & ONLINE",
-    "line1": "STYLE THAT GOES",
-    "line2": "BEYOND",
-    "line3": "THE TRENDS",
-    "subline": "Build the closet of your dreams — starting with what you already own.",
-    "buttonText": "Book Your Session Now",
-    "image": "images/hero.png"
-  },
-
+  "videosTitle": "Watch me",
+  "servicesTitleAccent": "services.",
+  "testimonialsTitle": "What my clients",
+  "galleryTitle": "Styling",
+  "videosTitleAccent": "style.",
   "about": {
     "eyebrow": "ABOUT ME",
     "title": "Hi, I'm your stylist.",
@@ -31,9 +25,62 @@
     ],
     "image": "images/brand.png"
   },
-
+  "testimonialsTitleAccent": "say.",
+  "servicesNote": "In-person services are currently available in the UAE. Online services are available worldwide.",
+  "cta": {
+    "eyebrow": "READY WHEN YOU ARE",
+    "title": "Book your session",
+    "titleAccent": "now.",
+    "text": "Message me on WhatsApp and tell me a little about you and your closet. I'll get back to you with the perfect session for your needs.",
+    "buttonText": "Book on WhatsApp"
+  },
+  "galleryTitleAccent": "gallery.",
+  "gallery": [
+    "images/gallery-1.png",
+    "images/gallery-2.png",
+    "images/gallery-3.png",
+    "images/gallery-4.png",
+    "images/gallery-5.png",
+    "images/gallery-6.png"
+  ],
+  "testimonials": [
+    {
+      "quote": "She completely changed how I see my closet. I found outfits I never knew I had — and I haven't bought anything new in months!",
+      "name": "Sara M.",
+      "detail": "Closet Styling · Dubai",
+      "stars": 5
+    },
+    {
+      "quote": "The closet audit was life-changing. Letting go of pieces that didn't serve me felt so freeing, and now everything I own actually gets worn.",
+      "name": "Layla A.",
+      "detail": "Closet Auditing · Abu Dhabi",
+      "stars": 5
+    },
+    {
+      "quote": "I sent her a photo of a blazer I almost gave away — she showed me five ways to style it. It's now my favourite piece!",
+      "name": "Nour K.",
+      "detail": "Online Styling Session",
+      "stars": 5
+    }
+  ],
+  "videos": [
+    "videos/video-1.mp4",
+    "videos/video-2.mp4",
+    "videos/video-3.mp4"
+  ],
   "servicesTitle": "Discover my styling",
-  "servicesTitleAccent": "services.",
+  "hero": {
+    "eyebrow": "PERSONAL STYLIST| UAE & ONLINE",
+    "line1": "STYLE THAT GOES",
+    "line2": "BEYOND",
+    "line3": "THE TRENDS",
+    "subline": "Build the closet of your dreams — starting with what you already own.",
+    "buttonText": "Book Your Session Now",
+    "image": "images/hero.png"
+  },
+  "footer": {
+    "line": "Beyond The Trends — Personal Stylist · UAE & Online"
+  },
   "services": [
     {
       "name": "Closet Auditing",
@@ -71,60 +118,5 @@
       "description": "I help you find the right pieces and shop them online — intentional additions that complete your wardrobe, not clutter it.",
       "comingSoon": false
     }
-  ],
-  "servicesNote": "In-person services are currently available in the UAE. Online services are available worldwide.",
-
-  "galleryTitle": "Styling",
-  "galleryTitleAccent": "gallery.",
-  "gallery": [
-    "images/gallery-1.png",
-    "images/gallery-2.png",
-    "images/gallery-3.png",
-    "images/gallery-4.png",
-    "images/gallery-5.png",
-    "images/gallery-6.png"
-  ],
-
-  "videosTitle": "Watch me",
-  "videosTitleAccent": "style.",
-  "videos": [
-    "videos/video-1.mp4",
-    "videos/video-2.mp4",
-    "videos/video-3.mp4"
-  ],
-
-  "testimonialsTitle": "What my clients",
-  "testimonialsTitleAccent": "say.",
-  "testimonials": [
-    {
-      "quote": "She completely changed how I see my closet. I found outfits I never knew I had — and I haven't bought anything new in months!",
-      "name": "Sara M.",
-      "detail": "Closet Styling · Dubai",
-      "stars": 5
-    },
-    {
-      "quote": "The closet audit was life-changing. Letting go of pieces that didn't serve me felt so freeing, and now everything I own actually gets worn.",
-      "name": "Layla A.",
-      "detail": "Closet Auditing · Abu Dhabi",
-      "stars": 5
-    },
-    {
-      "quote": "I sent her a photo of a blazer I almost gave away — she showed me five ways to style it. It's now my favourite piece!",
-      "name": "Nour K.",
-      "detail": "Online Styling Session",
-      "stars": 5
-    }
-  ],
-
-  "cta": {
-    "eyebrow": "READY WHEN YOU ARE",
-    "title": "Book your session",
-    "titleAccent": "now.",
-    "text": "Message me on WhatsApp and tell me a little about you and your closet. I'll get back to you with the perfect session for your needs.",
-    "buttonText": "Book on WhatsApp"
-  },
-
-  "footer": {
-    "line": "Beyond The Trends — Personal Stylist · UAE & Online"
-  }
+  ]
 }
