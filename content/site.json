@@ -30,18 +30,7 @@
     "image": "images/brand.png"
   },
   "servicesTitle": "Discover my styling",
-  "hero": {
-    "eyebrow": "PERSONAL STYLIST| UAE & ONLINE",
-    "line1": "STYLE THAT GOES",
-    "line2": "BEYOND",
-    "line3": "THE TRENDS",
-    "subline": "Build the closet of your dreams — starting with what you already own.",
-    "buttonText": "Book Your Session Now",
-    "image": "images/hero.png"
-  },
-  "footer": {
-    "line": "Beyond The Trends — Personal Stylist · UAE & Online"
-  },
+  "servicesTitleAccent": "services.",
   "services": [
     {
       "name": "Closet Auditing",
@@ -81,7 +70,7 @@
     }
   ],
   "servicesNote": "In-person services are currently available in the UAE. Online services are available worldwide.",
-  "showGallery": true,
+  "showGallery": false,
   "galleryTitle": "Styling",
   "galleryTitleAccent": "gallery.",
   "gallery": [
@@ -92,7 +81,7 @@
     "images/gallery-5.png",
     "images/gallery-6.png"
   ],
-  "showVideos": true,
+  "showVideos": false,
   "videosTitle": "Watch me",
   "videosTitleAccent": "style.",
   "videos": [
