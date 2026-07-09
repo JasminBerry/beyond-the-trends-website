@@ -96,6 +96,16 @@ img { max-width: 100%; display: block; }
   align-items: center;
   justify-content: space-between;
   padding: 16px 5vw;
+}
+/* The frosted-glass blur lives on this pseudo-element instead of .header
+   directly — backdrop-filter on .header itself would make it the containing
+   block for any position:fixed descendant (like the mobile menu), trapping
+   that menu inside the header's own height instead of the full screen. */
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   background: rgba(250, 248, 245, 0.9);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
