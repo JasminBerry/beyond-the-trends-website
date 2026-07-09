@@ -4,75 +4,38 @@
     "whatsappMessage": "Hi! I'd love to book a styling session ✨",
     "instagramHandle": "Beyond.The.Trends"
   },
-  "hero": {
-    "eyebrow": "PERSONAL STYLIST — UAE & ONLINE",
-    "line1": "STYLE THAT GOES",
-    "line2": "BEYOND",
-    "line3": "THE TRENDS",
-    "subline": "Build the closet of your dreams — starting with what you already own.",
-    "buttonText": "Book Your Session Now",
-    "image": "images/hero.png"
-  },
+  "videosTitle": "Watch me",
+  "servicesTitleAccent": "services.",
+  "testimonialsTitle": "What my clients",
+  "galleryTitle": "Styling",
+  "videosTitleAccent": "style.",
   "about": {
     "eyebrow": "ABOUT ME",
-    "title": "Hi, I'm your stylist.",
+    "title": "Hi, I'm Jazz your stylist!",
     "titleAccent": "Let's rethink your closet.",
     "paragraphs": [
-      "I believe great style isn't about buying more — it's about seeing what you already own with new eyes. My approach is sustainable at heart: we work with your existing wardrobe first, and shop minimally, intentionally, and only when truly needed.",
-      "Together we'll build the closet of your dreams — one that fits your lifestyle, flatters your body, and feels unmistakably you. I'll help you understand your body shape and how to dress it with confidence, so getting dressed becomes the easiest part of your day."
+      "I believe great style isn't about buying more; it's about seeing what you already own with new eyes. My approach is sustainable at heart: we work with your existing wardrobe first, and shop minimally, intentionally, and only when truly needed.",
+      "Together we'll build the closet of your dreams one that fits your lifestyle, flatters your body, and feels unmistakably you. I'll help you understand your body shape and how to dress it with confidence, so getting dressed becomes the easiest part of your day."
     ],
     "checklist": [
-      "Sustainable styling — use what you already have",
+      "Sustainable styling using what you already have",
       "Minimal, intentional shopping only when needed",
       "Understand your body & how to dress it",
       "A wardrobe that finally feels like you"
     ],
     "image": "images/brand.png"
   },
-  "servicesTitle": "Discover my styling",
-  "servicesTitleAccent": "services.",
-  "services": [
-    {
-      "name": "Closet Auditing",
-      "tag": "In-person · UAE",
-      "description": "We go through your closet together, piece by piece, to decide what stays and what goes — leaving you with a wardrobe that truly works for you.",
-      "comingSoon": false
-    },
-    {
-      "name": "Closet Styling",
-      "tag": "In-person · UAE",
-      "description": "I use what's already in your closet to recreate fresh new outfits — proof that your dream looks were hiding in your wardrobe all along.",
-      "comingSoon": false
-    },
-    {
-      "name": "Personal Styling",
-      "tag": "Coming Soon",
-      "description": "Full personal styling, tailored end-to-end to your life, body and personality. Launching soon — stay tuned on Instagram!",
-      "comingSoon": true
-    },
-    {
-      "name": "Online Consultation",
-      "tag": "Online · Anywhere",
-      "description": "A one-on-one video session where we talk style, body shape, wardrobe goals and build your personal style direction — wherever you are in the world.",
-      "comingSoon": false
-    },
-    {
-      "name": "Online Styling Session",
-      "tag": "Online · Anywhere",
-      "description": "Send me a photo (or a few!) of any item and I'll show you multiple ways to style it — turning one piece into many outfits.",
-      "comingSoon": false
-    },
-    {
-      "name": "Online Shopping Session",
-      "tag": "Online · Anywhere",
-      "description": "I help you find the right pieces and shop them online — intentional additions that complete your wardrobe, not clutter it.",
-      "comingSoon": false
-    }
-  ],
+  "testimonialsTitleAccent": "say.",
   "servicesNote": "In-person services are currently available in the UAE. Online services are available worldwide.",
-  "showGallery": false,
-  "galleryTitle": "Styling",
+  "cta": {
+    "eyebrow": "READY WHEN YOU ARE",
+    "title": "Book your session",
+    "titleAccent": "now.",
+    "text": "Message me on WhatsApp and tell me a little about you and your closet. I'll get back to you with the perfect session for your needs.",
+    "buttonText": "Book on WhatsApp"
+  },
   "galleryTitleAccent": "gallery.",
+  "showTestimonials": true,
   "gallery": [
     "images/gallery-1.png",
     "images/gallery-2.png",
@@ -81,13 +44,6 @@
     "images/gallery-5.png",
     "images/gallery-6.png"
   ],
-  "showVideos": false,
-  "videosTitle": "Watch me",
-  "videosTitleAccent": "style.",
-  "videos": [],
-  "showTestimonials": true,
-  "testimonialsTitle": "What my clients",
-  "testimonialsTitleAccent": "say.",
   "testimonials": [
     {
       "quote": "She completely changed how I see my closet. I found outfits I never knew I had — and I haven't bought anything new in months!",
@@ -108,14 +64,58 @@
       "stars": 5
     }
   ],
-  "cta": {
-    "eyebrow": "READY WHEN YOU ARE",
-    "title": "Book your session",
-    "titleAccent": "now.",
-    "text": "Message me on WhatsApp and tell me a little about you and your closet. I'll get back to you with the perfect session for your needs.",
-    "buttonText": "Book on WhatsApp"
+  "showVideos": false,
+  "showGallery": false,
+  "videos": [],
+  "servicesTitle": "Discover my styling",
+  "hero": {
+    "eyebrow": "PERSONAL STYLIST | UAE & ONLINE",
+    "line1": "STYLE THAT GOES",
+    "line2": "BEYOND",
+    "line3": "THE TRENDS",
+    "subline": "Build the closet of your dreams starting with what you already own.",
+    "buttonText": "Book Your Session Now",
+    "image": "images/hero.png"
   },
   "footer": {
     "line": "Beyond The Trends — Personal Stylist · UAE & Online"
-  }
+  },
+  "services": [
+    {
+      "name": "Closet Auditing",
+      "tag": "In-person · UAE",
+      "description": "We go through your closet together, piece by piece, to decide what stays and what goes, leaving you with a wardrobe that truly works for you.",
+      "comingSoon": false
+    },
+    {
+      "name": "Closet Styling",
+      "tag": "In-person · UAE",
+      "description": "I use what's already in your closet to recreate fresh new outfits, proof that your dream looks were hiding in your wardrobe all along.",
+      "comingSoon": false
+    },
+    {
+      "name": "Personal Shopping",
+      "tag": "Coming Soon",
+      "description": "We hit the malls together to shop for new pieces that fit your new style, honor your body type, and respect your lifestyle.",
+      "comingSoon": true
+    },
+    {
+      "name": "Online Consultation",
+      "tag": "Online · Anywhere",
+      "description": "A one-on-one video session where we talk style, body shape, wardrobe goals, and build your personal style direction wherever you are in the world.",
+      "comingSoon": false
+    },
+    {
+      "name": "Online Styling Session",
+      "tag": "Online · Anywhere",
+      "description": "Send me a photo (or a few!) of any item, and I'll show you multiple ways to style it, turning one piece into many outfits.",
+      "comingSoon": false
+    },
+    {
+      "name": "Online Shopping Session",
+      "tag": "Online · Anywhere",
+      "description": "I help you find the right pieces and shop them online, intentional additions that complete your wardrobe, not clutter it.",
+      "comingSoon": false
+    }
+  ]
 }
