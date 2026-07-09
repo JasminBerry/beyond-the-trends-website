@@ -30,7 +30,18 @@
     "image": "images/brand.png"
   },
   "servicesTitle": "Discover my styling",
-  "servicesTitleAccent": "services.",
+  "hero": {
+    "eyebrow": "PERSONAL STYLIST| UAE & ONLINE",
+    "line1": "STYLE THAT GOES",
+    "line2": "BEYOND",
+    "line3": "THE TRENDS",
+    "subline": "Build the closet of your dreams — starting with what you already own.",
+    "buttonText": "Book Your Session Now",
+    "image": "images/hero.png"
+  },
+  "footer": {
+    "line": "Beyond The Trends — Personal Stylist · UAE & Online"
+  },
   "services": [
     {
       "name": "Closet Auditing",
