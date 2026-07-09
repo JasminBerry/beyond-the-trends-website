@@ -10,6 +10,14 @@ fetch("content/site.json?_=" + Date.now())
   .then((C) => renderSite(C))
   .catch((err) => console.error("Could not load site content:", err));
 
+// Pulls the video ID out of any common YouTube URL shape
+// (youtu.be/ID, watch?v=ID, /embed/ID, /shorts/ID).
+function getYouTubeId(url) {
+  if (!url) return null;
+  const match = /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/.exec(url);
+  return match ? match[1] : null;
+}
+
 function renderSite(C) {
   const $ = (id) => document.getElementById(id);
 
@@ -131,14 +139,49 @@ function renderSite(C) {
   $("videos-title-accent").textContent = C.videosTitleAccent;
 
   const videosGrid = $("videos-grid");
-  C.videos.forEach((src) => {
-    const video = document.createElement("video");
-    video.src = src;
-    video.controls = true;
-    video.playsInline = true;
-    video.preload = "metadata";
-    videosGrid.appendChild(video);
+  let needsInstagramEmbedScript = false;
+
+  (C.videos || []).forEach((url) => {
+    const wrapper = document.createElement("div");
+    wrapper.className = "video-embed";
+
+    const youtubeId = getYouTubeId(url);
+    const instagramMatch = /instagram\.com\/(reel|p|tv)\/([^/?]+)/.exec(url || "");
+
+    if (youtubeId) {
+      const iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + youtubeId;
+      iframe.title = "Beyond The Trends styling video";
+      iframe.loading = "lazy";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      wrapper.appendChild(iframe);
+    } else if (instagramMatch) {
+      const blockquote = document.createElement("blockquote");
+      blockquote.className = "instagram-media";
+      blockquote.setAttribute("data-instgrm-permalink", url);
+      blockquote.setAttribute("data-instgrm-version", "14");
+      wrapper.appendChild(blockquote);
+      needsInstagramEmbedScript = true;
+    } else if (url) {
+      const link = document.createElement("a");
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.className = "video-fallback-link";
+      link.textContent = "Watch video ↗";
+      wrapper.appendChild(link);
+    }
+
+    if (wrapper.childNodes.length) videosGrid.appendChild(wrapper);
   });
+
+  if (needsInstagramEmbedScript) {
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.instagram.com/embed.js";
+    document.body.appendChild(script);
+  }
 
   /* ---------- Testimonials ---------- */
   setSectionVisible("testimonials", "nav-testimonials", C.showTestimonials);

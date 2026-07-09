@@ -88,13 +88,11 @@ collections:
             widget: "list"
             required: false
             field:
-              label: "Video File (.mp4)"
-              name: "clip"
-              widget: "file"
+              label: "Video Link"
+              name: "url"
+              widget: "string"
               required: false
-              media_folder: "/videos"
-              public_folder: "/videos"
-              hint: "Keep video files under 8MB or they may fail to upload through this dashboard."
+              hint: "Paste a YouTube link (any format) or an Instagram Reel/Post link. Do not upload video files here — paste a link instead."
 
           - {label: "Show Testimonials Section?", name: "showTestimonials", widget: "boolean", default: true, required: false, hint: "Turn off to hide the whole Testimonials section from the site instead of deleting its title."}
           - {label: "Testimonials Section Title", name: "testimonialsTitle", widget: "string", required: false}
