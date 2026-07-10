@@ -52,6 +52,12 @@
       "stars": 5
     },
     {
+      "stars": 5,
+      "name": "هناء فاروق",
+      "quote": "غيرتلي ستايلي تماما. مكنتش متوقعة أني بعمر ال٦٢ يكون عندي ستايل جديد ومريح ومختلف عن اللي كان في بالي. ما شاء الله أحلى ستايلست ",
+      "detail": "Personal styling"
+    },
+    {
       "quote": "The closet audit was life-changing. Letting go of pieces that didn't serve me felt so freeing, and now everything I own actually gets worn.",
       "name": "Layla A.",
       "detail": "Closet Auditing · Abu Dhabi",
@@ -62,6 +68,12 @@
       "name": "Nour K.",
       "detail": "Online Styling Session",
       "stars": 5
+    },
+    {
+      "stars": 5,
+      "quote": "I thought I needed to buy new clothes but I ended up with new outfits Jazz created from what I already had! I love every one of them",
+      "name": "Razan Ali",
+      "detail": "Closet auditing and styling - Dubai"
     }
   ],
   "showVideos": false,
